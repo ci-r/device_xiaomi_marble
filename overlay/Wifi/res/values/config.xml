@@ -12,4 +12,5 @@
 
     <bool name="config_wifiMultiStaLocalOnlyConcurrencyEnabled">true</bool>
     <bool name="config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled">true</bool>
+    <bool name="config_wifiMultiStaMultiInternetConcurrencyEnabled">true</bool>
 </resources>
